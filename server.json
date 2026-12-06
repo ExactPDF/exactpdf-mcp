@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.exactpdf/mcp",
+  "title": "ExactPDF",
+  "description": "ExactPDF local stdio MCP client: hosted API PDF merge, split, compress, Markdown source packs.",
+  "version": "0.2.20",
+  "websiteUrl": "https://exactpdf.com/docs/api",
+  "repository": {
+    "url": "https://github.com/ExactPDF/exactpdf-mcp",
+    "source": "github",
+    "subfolder": "packages/exactpdf-mcp"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@exactpdf/mcp",
+      "version": "0.2.20",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "EXACTPDF_API_KEY",
+          "description": "API key for hosted ExactPDF API processing. Optional to start the local server and use setup guidance; required for hosted PDF workflows.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

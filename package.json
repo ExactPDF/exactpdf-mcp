@@ -1,0 +1,79 @@
+{
+  "name": "@exactpdf/mcp",
+  "version": "0.2.20",
+  "description": "MCP server for ExactPDF \u2014 target-size compression, structured Markdown/RAG source packs, PDF JSON, bounded PDF audio jobs, and API credits.",
+  "mcpName": "com.exactpdf/mcp",
+  "type": "module",
+  "main": "./dist/run.js",
+  "exports": {
+    ".": "./dist/run.js"
+  },
+  "bin": {
+    "exactpdf-mcp": "dist/run.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "llms-install.md",
+    "server.json"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "homepage": "https://exactpdf.com/mcp",
+  "bugs": {
+    "url": "https://github.com/ExactPDF/exactpdf-mcp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ExactPDF/exactpdf-mcp.git"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "pdf",
+    "exactpdf",
+    "cursor",
+    "cursor-mcp",
+    "claude",
+    "claude-desktop",
+    "codex",
+    "headless-pdf",
+    "pdf-api",
+    "pdf-mcp",
+    "pdf-compression",
+    "pdf-to-markdown",
+    "pdf-to-json",
+    "pdf-to-images",
+    "target-size-compression",
+    "rag",
+    "ocr",
+    "images-to-pdf",
+    "merge-pdf",
+    "split-pdf"
+  ],
+  "author": "ExactPDF",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.31.0",
+    "zod": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.17",
+    "typescript": "5.6.3"
+  },
+  "overrides": {
+    "proxy-addr": "2.0.8",
+    "fast-uri": "3.1.7",
+    "hono": "4.12.34",
+    "qs": "6.16.0"
+  }
+}
