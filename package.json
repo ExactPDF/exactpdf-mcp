@@ -1,7 +1,7 @@
 {
   "name": "@exactpdf/mcp",
-  "version": "0.2.20",
-  "description": "MCP server for ExactPDF \u2014 target-size compression, structured Markdown/RAG source packs, PDF JSON, bounded PDF audio jobs, and API credits.",
+  "version": "0.2.21",
+  "description": "MCP server for ExactPDF — target-size compression, structured Markdown/RAG source packs, PDF JSON, bounded PDF audio jobs, and API credits.",
   "mcpName": "com.exactpdf/mcp",
   "type": "module",
   "main": "./dist/run.js",
@@ -22,7 +22,8 @@
   },
   "homepage": "https://exactpdf.com/mcp",
   "bugs": {
-    "url": "https://github.com/ExactPDF/exactpdf-mcp/issues"
+    "url": "https://github.com/ExactPDF/exactpdf-mcp/issues",
+    "email": "support@exactpdf.com"
   },
   "repository": {
     "type": "git",

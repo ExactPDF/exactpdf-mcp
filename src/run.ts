@@ -32,7 +32,7 @@ import {
 } from './workflow.js'
 
 const BASE = (process.env.EXACTPDF_API_BASE ?? 'https://exactpdf.com').replace(/\/$/, '')
-const MCP_PACKAGE_VERSION = '0.2.20'
+const MCP_PACKAGE_VERSION = '0.2.21'
 
 function exactPdfFetch(path: string, init: RequestInit = {}): Promise<Response> {
     const headers = new Headers(init.headers)

@@ -3,7 +3,7 @@
   "name": "com.exactpdf/mcp",
   "title": "ExactPDF",
   "description": "ExactPDF local stdio MCP client: hosted API PDF merge, split, compress, Markdown source packs.",
-  "version": "0.2.20",
+  "version": "0.2.21",
   "websiteUrl": "https://exactpdf.com/docs/api",
   "repository": {
     "url": "https://github.com/ExactPDF/exactpdf-mcp",
@@ -14,7 +14,7 @@
     {
       "registryType": "npm",
       "identifier": "@exactpdf/mcp",
-      "version": "0.2.20",
+      "version": "0.2.21",
       "transport": {
         "type": "stdio"
       },
