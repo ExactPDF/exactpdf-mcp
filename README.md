@@ -2,6 +2,8 @@
 
 <!-- mcp-name: com.exactpdf/mcp -->
 
+[![ExactPDF/exactpdf-mcp MCP server](https://glama.ai/mcp/servers/ExactPDF/exactpdf-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ExactPDF/exactpdf-mcp)
+
 Model Context Protocol (stdio) server for **ExactPDF** — production PDF tools for **Cursor**, **Claude Desktop**, **Codex**, and any MCP client.
 
 Use it when an agent needs to inspect, merge, split, rotate, compress to upload limits, extract text, export PDF JSON, export structured Markdown for RAG, or build images-to-PDF workflows without writing fragile PDF plumbing.
@@ -9,6 +11,11 @@ Use it when an agent needs to inspect, merge, split, rotate, compress to upload 
 **Design principle:** every tool should work on first run, explain credit cost before risky work, return a local output path for files, and expose precise HTTP/API errors when something fails.
 
 Developer quickstart: [https://exactpdf.com/developers](https://exactpdf.com/developers)
+
+
+## Try it on Glama
+
+The [Glama listing](https://glama.ai/mcp/servers/ExactPDF/exactpdf-mcp) lets you browse the tools, check the quality score, and test the server online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
 
 ## One-minute Setup
 
