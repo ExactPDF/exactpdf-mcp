@@ -386,7 +386,7 @@ If you only need a one-off file, the free browser tools do the same jobs without
 [compress PDF to 200 KB](https://exactpdf.com/tools/compress-pdf-to-200kb),
 [PDF merger](https://exactpdf.com/tools/pdf-merger),
 [photo to PDF](https://exactpdf.com/tools/photo-to-pdf) and
-[PDF to JPG](https://exactpdf.com/tools/pdf-to-jpg).
+[PDF to JPG](https://exactpdf.com/tools/convert-pdf-to-jpg).
 
 ## License
 
