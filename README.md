@@ -379,6 +379,15 @@ The package must exist on the public npm registry before the MCP Registry can ve
 - [https://exactpdf.com/developers](https://exactpdf.com/developers)
 - [https://exactpdf.com/docs/api](https://exactpdf.com/docs/api)
 
+## Same jobs in the browser (no API key)
+
+If you only need a one-off file, the free browser tools do the same jobs without an account:
+[compress PDF to an exact size](https://exactpdf.com/tools/compress-pdf),
+[compress PDF to 200 KB](https://exactpdf.com/tools/compress-pdf-to-200kb),
+[PDF merger](https://exactpdf.com/tools/pdf-merger),
+[photo to PDF](https://exactpdf.com/tools/photo-to-pdf) and
+[PDF to JPG](https://exactpdf.com/tools/pdf-to-jpg).
+
 ## License
 
 MIT
